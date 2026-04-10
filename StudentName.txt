@@ -1,0 +1,3 @@
+Name=Charan Nihaal R
+Branch/Sec= CSE A
+Year=2025-2029
